@@ -1,0 +1,5 @@
+date,avg_temperature,precipitation,wind_speed,humidity
+2023-06-01,75,0.0,5,60
+2023-06-02,78,0.2,7,65
+2023-06-03,82,0.0,4,55
+...
